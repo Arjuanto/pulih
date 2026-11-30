@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Native launch screen shown before Flutter draws its first frame.
+     Brand green instead of the default white, so the hand-off to the
+     in-app splash (lib/app_splash.dart) is invisible. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/pulih_green" />
+</layer-list>

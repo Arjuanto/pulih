@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette for the native splash. Mirrors AppColors in
+         lib/app_theme.dart so the hand-off into Flutter is seamless. -->
+    <color name="pulih_green">#075239</color>
+    <color name="pulih_green_light">#0A8A5B</color>
+</resources>

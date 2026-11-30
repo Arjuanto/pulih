@@ -1,0 +1,4 @@
+storePassword=GANTI_DENGAN_PASSWORD_KEYSTORE
+keyPassword=GANTI_DENGAN_PASSWORD_KEY
+keyAlias=pulih
+storeFile=pulih-release.jks

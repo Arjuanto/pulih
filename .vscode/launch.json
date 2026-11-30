@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Pulih (emulator Android)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "emulator-5554",
+      "args": ["--dart-define=API_URL=http://10.0.2.2:8000/api"]
+    },
+    {
+      "name": "Pulih (desktop/iOS simulator)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": ["--dart-define=API_URL=http://localhost:8000/api"]
+    }
+  ]
+}
